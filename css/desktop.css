@@ -1,0 +1,179 @@
+body{
+    overflow-x: hidden;
+}
+.nav {
+    height: 5.5rem;
+    padding: 0 1.5rem;
+    position: sticky;
+    top: 0;
+    /* z-index: 5; */
+}
+
+.fondoHeader {
+    height: 22vh;
+    font-size: 2.9rem;
+    padding-bottom: 1rem;
+    align-content: end;
+    /* z-index: 2; */
+}
+
+.titulo {
+    gap: 0 0.5rem;
+    line-height: 5rem;
+}
+
+.imgNav {
+    display: none;
+}
+
+.logonav {
+    display: block;
+    height: 5rem;
+    width: auto;
+}
+main{
+    justify-items: center;
+}
+.nav h2 {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 200;
+}
+
+.bars {
+    display: none;
+}
+
+.mundoNav {
+    height: 1.6rem;
+    width: 1.6rem;
+}
+
+.cardOriginal {
+    position: relative;
+    display: flex;
+    justify-content: left;
+    align-content: start;
+    margin: 8rem 2rem 11.5rem 2rem;
+    padding: 3rem 4rem;
+    overflow: visible;
+    height: 32rem;
+    max-width: 80rem;
+}
+
+.img {
+    width: 9rem;
+    order: 1;
+    display: block;
+}
+
+.perfil {
+    order: 2;
+    width: 18.5rem;
+    height: 7rem;
+    display: block;
+    margin-left: 5rem;
+}
+
+.subtituloCard {
+    display: flex;
+    order: 3;
+    height: 5rem;
+    font-size: 2.3rem;
+    width: 75%;
+    margin-right: 50%;
+}
+.Parrafo {
+    order: 6;
+    display: flex;
+    justify-content: start;
+    width: 70%;
+}
+.texto{
+    width: 30rem;
+    font-size: 0.7rem;
+}
+
+.lata {
+    order: 5;
+    width: 17rem;
+    bottom: -5rem;
+    left: 70%;
+    position: absolute;
+}
+
+.lata img {
+    min-width: 17rem ;
+    height: auto;
+}
+.contenedorFooter{
+    margin-top: 4.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-self: center;
+    min-width: 60rem;
+    max-width:80rem;
+    align-items: start;
+    /* border: solid 0.2rem red; */
+}
+.contenedorRedes{
+    order: 1;
+    width: 13rem;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 1.5rem;
+    align-content: end;
+    justify-content: left;
+}
+.redes{
+    flex-wrap: wrap;
+    justify-content: left;
+}
+.tituloFooter{
+    font-size: 1.5rem;
+}
+.imgFooter{
+    width: auto;
+    height: 6rem;
+}
+.acercaDe{
+    margin-left: 5%;
+    align-items: end;
+    padding: 0;
+    order: 2;
+    width: 50%;
+}
+.finalfooter{
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    padding-bottom: 0.6rem;
+}
+.derechos{
+    display: flex;
+    justify-content: left;
+    gap: 1rem;
+    font-size: 0.8rem;
+    margin-left: 1.5rem;
+}
+.acerca{
+    height: 10rem;
+    padding: 0;
+    align-content: start;
+}
+.accesibilidad{
+    display: flex;
+    background-color: rgb(33, 33, 33);
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 2.5rem;
+    width:2.5rem;
+    border-radius: 50rem;
+    font-size: 1.5rem;
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+
+}

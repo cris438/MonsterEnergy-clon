@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-size: 62.5%;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.nav {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    font-size: 1.5rem;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    z-index: 3;
+}
+
+.imgNav {
+    height: 2.3rem;
+    width: 2rem;
+}
+
+.mundoNav {
+    height: 1rem;
+    width: 1rem;
+}
+
+.fondoHeader {
+
+    background-image: url(/images/mobileHeaderBg.webp);
+    background-size: cover;
+    background-position: bottom;
+    height: 25vh;
+    width: 100%;
+    display: flex;
+    color: white;
+    justify-content: center;
+    font-size: 1.4rem;
+    z-index: 1;
+    padding-bottom: 2rem;
+}
+.titulo{
+    width: 66%;
+    position: static;
+    display: flex;
+    align-content: end;
+    justify-content: center;
+    transform: scaleX(1.5);
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    z-index: 2;
+}
+.letrasD {
+    color: #6bd41a;
+    margin-left: 0.3rem;
+} 
+.cardOriginal{
+    border: solid 0.2rem rgb(255, 255, 255, 0.5);
+    height: auto;
+    margin: 8rem 1rem;
+    margin-bottom: 12rem;
+    color: white;
+    flex-wrap: wrap;
+    align-content: start;
+    box-sizing: border-box;
+    padding: 0.5rem 0.5rem 2rem 0.5rem;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    /* overflow: hidden; */
+}
+.img{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.cardOriginal img{
+    height: 7.3rem;
+    width: 20.7em;
+    padding: 0.7rem;
+    margin-right: 0.2rem;
+}
+.subtituloCard{
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    transform: scaleX(1.5);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 0.5rem;
+    align-content: center;
+    font-size: 1.7rem;
+    width: 73%;
+    height: 63%;
+}
+.subtituloCard h2{
+    font-weight: 700;
+    line-height: 2.5rem;
+}
+.perfil{
+    border: solid 0.1rem white;
+    height: 7rem;
+    width: 20rem;
+}
+.sabor1{
+    border-bottom: solid 0.1rem white;
+}
+.sabor1 h2{
+    letter-spacing: 0.1rem;
+}
+.sabor{
+    padding: 1rem;
+    text-align: center;
+}
+.sabor h2{
+    font-weight: 100;
+}
+.sabor2{
+    margin: 0 1rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.lata{
+    margin-top: 1.5rem;
+    width: 40%;
+    height: auto;
+    order: 1;
+
+}
+.Parrafo{
+    margin-top: 1.5rem;
+    justify-self: right;
+    width: 60%;
+    order: 2;
+}
+.Parrafo h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    line-height: 1.5rem;
+
+}
+.lata img{
+    /* position: absolute; */
+    /* left: 1rem; */
+    height: auto; 
+    width: 100%;
+    min-width: 7rem;
+    /* max-width: 8rem; */
+}
+.naranja{
+    height: auto; 
+    width: 50%;
+    min-width: 7rem;
+}
+.blanco{
+    margin-bottom: 7rem;
+}
+footer{
+    border-top: solid rgb(255, 255, 255, 0.5) 0.1rem;
+}
+.tituloFooter{
+    color: rgb(255, 255, 255, 0.5);
+    letter-spacing: 0.7rem;
+    font-size: 1.2rem;
+    display: flex;
+    margin-left: 0.7rem;
+    padding: 3rem 0;
+    justify-content: center;
+}
+.acercaDe{
+    color: rgb(255, 255, 255, 0.5);
+    display: flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5rem 1rem;
+    gap: 5rem 2rem;
+}
+.acerca{
+    width: 50%;
+    line-height: 2.5rem;
+}
+.acerca li{
+    list-style: none;
+    font-weight: 100;
+    font-size: 1rem;
+}
+.acerca p{
+    font-size: 1.2rem;
+    color: white;
+}
+.contenedorRedes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.imgFooter{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+.imgFooter{
+    width: 100%;
+}
+.imgFooter img{
+    height: auto;
+    width: 12rem;
+}
+.redes{
+    width: 100%;    
+    display: flex;
+    gap: 0.7rem;
+    justify-content: center;
+}
+.footerCicle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: 100;
+    color: white;
+    height: 2.4rem;
+    width: 2.4rem;
+    border-radius: 5rem;
+    border: solid 0.1rem rgb(255, 255, 255, 0.5);
+}
+.finalfooter{
+    color: rgb(255, 255, 255, 0.5);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    font-size: 0.7rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+.derechos{
+    list-style: none;
+    text-align: center;
+}
+.derechos li{
+    margin: 1rem 0;
+}
+
+.nav h2, .logonav{
+    display: none;
+}
+.accesibilidad{
+    display: flex;
+    background-color: rgb(33, 33, 33);
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 0, 0);
+    height: 2.5rem;
+    width:2.5rem;
+    border-radius: 50rem;
+    font-size: 1.5rem;
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+
+}
